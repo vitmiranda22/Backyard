@@ -104,3 +104,28 @@ Plain HTML/CSS pages (own `css/style.css`, no build step), separate from the app
 It's served by a tiny FastAPI app, `marketing/server/app.py` (Render web service `backyard-marketing`, Python runtime), not by static hosting: static hosting can't branch on the `Accept` header, and the homepage and error pages negotiate Markdown/JSON/HTML for agents. Everything else is served byte-for-byte from `marketing/site/`. The old `_redirects` file is no longer read; clean URLs (`/privacy`, `/terms`, `/support`) live in `CLEAN_URL_REWRITES` in `app.py`. The app deliberately disables FastAPI's auto `/docs` and `/openapi.json` — agent-readiness scanners read a published spec as "this site offers an API". Tests: `cd marketing/server && pip install -r requirements-dev.txt && pytest -q`.
 
 Changes here don't go live until committed **and pushed** — Render auto-deploys `backyard-marketing` on push. Changing a Render service's runtime type (e.g. static → python) in `render.yaml` does **not** apply to an existing service; it has to be deleted and recreated via a manual Blueprint sync, then the custom domain re-attached.
+
+## Project Control Center
+
+This project is watched by Project Control Center, the user's read-only dashboard for all their projects. It scans
+this folder (it never changes files here) and shows the project's stack, plan, ideas, releases and deployments.
+
+Keep `PROJECT-CONTROL.md` at the project root accurate. Update it (and its `updated:` date) whenever you:
+- add, remove or replace a hosting provider, external API, database or environment;
+- add or reorganize a top-level folder or component;
+- change how the project is run, or the overall architecture.
+
+Plan and ideas (the dashboard imports these after each scan):
+- When we brainstorm an idea, add it under `ideas:` (title, short description, optional effort_hours).
+- When we agree on concrete work, add it under `tasks:` (title, description, priority, optional estimate_hours).
+- When we agree when to do a task, set `week:` to that week's Monday (YYYY-MM-DD). Plan at most 4 tasks per week,
+  filling the coming weeks in order of priority. The dashboard never moves a task the user already scheduled.
+- As work on a task moves along, update its `stage:` (brainstorm → implementation → validation → testing).
+  When it is finished, add `status: done`.
+- Only add new entries; don't remove or rename existing ones (each entry is imported once, by title).
+
+Keep the YAML header valid (between the `---` lines). Never put secrets, keys, passwords or tokens in it;
+name environment variables instead of copying their values.
+
+Current plan (exported by Project Control Center, refreshed automatically; read-only):
+@~/.pcc/plans/Backyard.md

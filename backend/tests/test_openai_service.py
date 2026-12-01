@@ -275,3 +275,61 @@ async def test_generate_closing_beat_includes_persona_name_in_the_prompt(monkeyp
     )
 
     assert "as Silas" in captured["input"]
+
+
+# --- generate_narration: lengthening retry -------------------------------------
+# Live premium stories came back 98-157 words against a 200-250 target once
+# web_search was on, so a clearly short draft gets one tool-free rewrite.
+
+def _queued_create(texts, calls):
+    async def _create(*args, **kwargs):
+        calls.append(kwargs)
+        response = FakeResponse(output_text=texts.pop(0))
+        response.status, response.incomplete_details = "completed", None
+        return response
+    return _create
+
+
+@pytest.mark.asyncio
+async def test_short_narration_gets_one_lengthening_rewrite(monkeypatch):
+    calls = []
+    monkeypatch.setattr(openai_service.client.responses, "create",
+                        _queued_create(["Short draft. " * 50, "Full story. " * 110], calls))
+
+    text = await openai_service.generate_narration(
+        street="Main St", neighborhood="Downtown", city="Springfield", country="US",
+        mood="time_machine", content_safety=False, zone_data="facts", is_premium=True,
+    )
+
+    assert len(text.split()) == 220
+    assert len(calls) == 2
+    assert "tools" not in calls[1]  # the rewrite never pays for another web search
+    assert calls[1]["input"][1] == {"role": "assistant", "content": ("Short draft. " * 50).strip()}
+
+
+@pytest.mark.asyncio
+async def test_long_enough_narration_is_not_rewritten(monkeypatch):
+    calls = []
+    monkeypatch.setattr(openai_service.client.responses, "create", _queued_create(["Word " * 200], calls))
+
+    text = await openai_service.generate_narration(
+        street="Main St", neighborhood="Downtown", city="Springfield", country="US",
+        mood="time_machine", content_safety=False, zone_data="facts", is_premium=True,
+    )
+
+    assert len(text.split()) == 200
+    assert len(calls) == 1
+
+
+@pytest.mark.asyncio
+async def test_keeps_the_draft_when_the_rewrite_is_not_longer_or_fails(monkeypatch):
+    calls = []
+    monkeypatch.setattr(openai_service.client.responses, "create",
+                        _queued_create(["Short draft. " * 50, "Even shorter."], calls))
+
+    text = await openai_service.generate_narration(
+        street="Main St", neighborhood="Downtown", city="Springfield", country="US",
+        mood="time_machine", content_safety=False, zone_data="facts", is_premium=True,
+    )
+
+    assert text == ("Short draft. " * 50).strip()

@@ -53,6 +53,9 @@ MODEL = "gpt-4.1-mini"
 PREMIUM_VOICE_MODEL = "gpt-4.1"
 PREMIUM_VOICE_MOODS = {"unfiltered"}
 
+# Below this many words a narration gets one lengthening rewrite (see _lengthen); keyed by is_premium.
+SHORT_RETRY_WORDS = {True: 180, False: 135}
+
 
 def _pick_structure_moves(mood: str) -> tuple:
     """
@@ -175,7 +178,9 @@ async def generate_narration(
         event_context=event_context,
     )
 
-    duration_phrase = "45-60 seconds" if is_premium else "35-45 seconds"
+    # Must match build_prompt's format_line: this was left at the old 45-60s/35-45s after the length change, and the
+    # model followed it over the system prompt (live premium stories came back 98-157 words).
+    duration_phrase = "200 to 250 words, 80-100 seconds" if is_premium else "150 to 180 words, 60-70 seconds"
 
     user_message = (
         f"Generate a {mood} narration for someone at "
@@ -242,24 +247,15 @@ async def generate_narration(
                 f"max_output_tokens further."
             )
 
-        narration = None
-        try:
-            narration = response.output_text
-        except Exception:
-            pass
-
-        if not narration and response.output:
-            text_parts = []
-            for item in response.output:
-                if getattr(item, "type", None) == "message":
-                    for part in getattr(item, "content", []):
-                        if getattr(part, "text", None):
-                            text_parts.append(part.text)
-            if text_parts:
-                narration = " ".join(text_parts)
-
+        narration = _response_text(response)
         if narration:
             narration = _strip_citations(narration)
+
+        # With web_search on, gpt-4.1-mini's length swings widely (live: 114-368 words for the same 200-250 target).
+        # A clearly short draft gets one fast rewrite with no tools (~5s, inside the app's 45s budget), grounded in
+        # its own draft + the zone data already in the system prompt; keep whichever version is longer.
+        if narration and len(narration.split()) < SHORT_RETRY_WORDS[is_premium]:
+            narration = await _lengthen(mood, system_prompt, user_message, narration, is_premium) or narration
 
         logger.info(f"OpenAI narration length: {len(narration) if narration else 0} chars")
         logger.info(f"OpenAI narration preview: {narration[:300] if narration else 'EMPTY'}...")
@@ -278,6 +274,52 @@ async def generate_narration(
         import traceback
         logger.error(traceback.format_exc())
         return None
+
+
+def _response_text(response):
+    """The model's text from a Responses API result, or None."""
+    try:
+        if response.output_text:
+            return response.output_text
+    except Exception:
+        pass
+    text_parts = []
+    for item in response.output or []:
+        if getattr(item, "type", None) == "message":
+            for part in getattr(item, "content", []):
+                if getattr(part, "text", None):
+                    text_parts.append(part.text)
+    return " ".join(text_parts) or None
+
+
+async def _lengthen(mood: str, system_prompt: str, user_message: str, draft: str, is_premium: bool):
+    """One rewrite of a too-short narration at full length. Returns the longer text, or None to keep the draft."""
+    target = "200 to 250" if is_premium else "150 to 180"
+    try:
+        response = await client.responses.create(
+            model=PREMIUM_VOICE_MODEL if mood in PREMIUM_VOICE_MOODS else MODEL,
+            instructions=system_prompt,
+            input=[
+                {"role": "user", "content": user_message},
+                {"role": "assistant", "content": draft},
+                {"role": "user", "content": (
+                    f"That is {len(draft.split())} words; it must be {target} words. Rewrite it at full length: go "
+                    f"deeper into the same story (who, what happened, what it led to) using only facts already in "
+                    f"your draft or in the zone data. Same voice, no new places, no citations. Reply with the "
+                    f"narration only."
+                )},
+            ],
+            temperature=1.0 if mood == "unfiltered" else 0.8,
+            max_output_tokens=2048,
+        )
+        text = _response_text(response)
+        text = _strip_citations(text) if text else None
+        if text and len(text.split()) > len(draft.split()):
+            logger.info(f"Lengthened short narration: {len(draft.split())} -> {len(text.split())} words")
+            return text
+    except Exception as e:
+        logger.warning(f"Lengthening retry failed, keeping the short draft: {e}")
+    return None
 
 
 async def generate_museum_narration(object_facts: dict, museum_name: str, voice: str) -> str:

@@ -204,6 +204,66 @@ tasks:
     description: Premium opt-in 4-chapter story about one place, offered when zone data is rich. POST /api/deep-dive/outline and /chapter, DeepDiveSheet on the walking card. Built and tested; needs a real-device walk, then OTA.
     priority: medium
     stage: testing
+  - title: "Fix false claims in the story \"Sumida Park, Asakusa, on the \\\"Asakusa Unfiltered\\\" walk in Tokyo\""
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-asakusa-shrine-tokyo.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-birdcage-walk-st-james-park-london.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-bowling-green-new-york.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-bridge-street-westminster-london.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-broad-sanctuary-westminster-london.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-rue-de-la-bucherie-paris.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story on its app-story-via-di-san-gregorio-rome.png screen"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story \"Broad Sanctuary, Westminster, on the \\\"Westminster's Dark Corners\\\" walk in London\""
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story at Broad Sanctuary, Westminster, on the \"Westminster's Dark Corners\" walk in London"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story at City Hall Park, Civic Center, on the \"How Lower Manhattan Works\" walk in New York"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
+  - title: "Fix false claims in the story at Via di San Gregorio, Celio, on the \"Ancient Rome Up Close\" walk in Rome"
+    description: "Corrected the wrong facts in this story on the tester walk and its copy, and re-recorded its audio (2026-12-01)."
+    priority: medium
+    stage: testing
+    status: done
 ---
 
 ## How it works

@@ -28,7 +28,7 @@ providers:
     use: error reporting
 apis:
   - name: OpenAI
-    use: narration generation (GPT-4.1-mini) with web search
+    use: narration generation (GPT-4.1-mini) with web search; story fact-check reviewers (gpt-5-mini, gpt-5) in backend/scripts/review_tours.py
   - name: Google Street View
     use: street-level photo of each narrated spot
   - name: Google Cloud TTS
@@ -138,8 +138,8 @@ tools:
     use: "talks to Cloudflare R2 through its S3 API"
   - name: OpenAI
     type: ai_model
-    what: "GPT-4.1-mini / GPT-4.1 via the Responses API"
-    use: "writes each narration, with web search"
+    what: "GPT-4.1-mini / GPT-4.1, plus gpt-5-mini / gpt-5, via the Responses API"
+    use: "writes each narration, with web search; gpt-5-mini and gpt-5 fact-check stories in scripts/review_tours.py"
   - name: Google Cloud
     type: api
     what: "Google Cloud APIs"
@@ -264,6 +264,10 @@ tasks:
     priority: medium
     stage: testing
     status: done
+  - title: "Automatic story reviewers"
+    description: "backend/scripts/review_tours.py fact-checks stories claim by claim with web search (gpt-5-mini, second opinion gpt-5), plus a whole-walk review. Calibrated on 10 stories with 17 known errors: ~80% caught per run. Next: score the current prompt on the 48 tester stops, then the prompt fixes."
+    priority: high
+    stage: validation
 ---
 
 ## How it works

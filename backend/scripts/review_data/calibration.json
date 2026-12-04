@@ -1,0 +1,138 @@
+[
+ {
+  "place": "Via di San Gregorio",
+  "neighborhood": "Celio",
+  "city": "Rome",
+  "lat": 41.8898,
+  "lng": 12.4906,
+  "mood": "time_machine",
+  "original": "It's 1933. The Via dei Trionfi is freshly inaugurated, a grand avenue stretching from the Colosseum to Piazzale di Porta Capena. This isn't just any street; it's a monumental axis designed to showcase Rome's ancient glory. On your right, the Palatine Hill rises, its imperial palaces casting long shadows over the bustling thoroughfare. To your left, the Circus Maximus sprawls, echoing with the distant roars of chariot races. The air is thick with the scent of fresh stone and the promise of a new era. But look closely: the old Via di San Gregorio, now transformed, still whispers its ancient past beneath the modern facade. The cobblestones beneath your feet have borne witness to centuries of history, from the days of the Via Triumphalis to the grand redesigns of the Fascist era. As you walk, the weight of Rome's layered history presses in, a testament to its enduring legacy.",
+  "corrected": "It's 1933. The Via dei Trionfi is freshly inaugurated, a grand avenue stretching from the Colosseum to Piazzale di Porta Capena. This isn't just any street; it's a monumental axis designed to showcase Rome's ancient glory. On your right, the Palatine Hill rises, its imperial palaces casting long shadows over the new road. On your left climbs the Celio, the Caelian Hill, with a fountain designed by Antonio Muñoz and the Antiquarium on its slope. The Circus Maximus isn't alongside you at all. It lies beyond the Palatine, off toward the Porta Capena end, and this old street was the link between that end and the Arch of Constantine. The air is thick with the scent of fresh stone and the promise of a new era. But look closely: the old Via di San Gregorio, now transformed, still whispers its past beneath the modern facade. The valley under your feet carried traffic between Rome's great monuments long before the grand redesigns of the Fascist era. As you walk, the weight of Rome's layered history presses in.",
+  "known_errors": [
+   "Says the Circus Maximus sprawls alongside the avenue; the Celio is on that side and the Circus Maximus lies beyond the Palatine."
+  ]
+ },
+ {
+  "place": "Rue de la Bûcherie",
+  "neighborhood": "Latin Quarter",
+  "city": "Paris",
+  "lat": 48.8526,
+  "lng": 2.3471,
+  "mood": "hidden_city",
+  "original": "You’d assume that tree lining Rue de la Bûcherie is just a pretty cherry blossom. It’s not. Those delicate pink flowers belong to the cerisier à fleurs, a flowering cherry, planted right here to cut through the gray stone and concrete with a flash of spring magic. But that’s not even the secret. Look down at the sidewalk near number 10—there’s a marker hiding there, almost erased by time and footsteps. That spot used to be the pulse of the Latin Quarter’s literary heartbeat, shadowed by the English-language Shakespeare and Company bookstore just around the corner, founded in 1951. This wasn’t just any bookstore; it was a sanctuary for the lost, a refuge where writers like Hemingway and Joyce found their voices. And beneath those cherry blossoms, the street itself remembers the echo of footsteps from centuries ago, when the Faculty of Medicine was reshaping Paris just a few blocks away. This isn’t just a street lined with trees—it’s a whispered conversation between centuries, where every petal and stone holds a story waiting for someone to notice. Now, walk toward the Seine—the next secret’s waiting right by the bouquinistes’ green stalls.",
+  "corrected": "You'd assume the bookshop on this street is the famous one from the 1920s. It's not. Shakespeare and Company sits right here on Rue de la Bûcherie, at number 37, but it opened in 1951 as Le Mistral, George Whitman's shop, and only took its famous name in 1964. The original Shakespeare and Company, where Hemingway and Joyce borrowed books and gathered, was Sylvia Beach's shop. She opened it in 1919 on rue Dupuytren, moved it to rue de l'Odéon, published Joyce's Ulysses there in 1922, and closed it in 1941. Whitman borrowed the name as a tribute. His own early regulars were a different crowd: Beat writers like Allen Ginsberg and William Burroughs. Now look along the street toward numbers 13 to 15. That's the old Faculty of Medicine, and inside is the dissection amphitheatre where the anatomist Jacques-Bénigne Winslow taught. Students packed in to watch bodies opened up, on the same short street where tourists now line up for a photo outside a bookshop. This isn't just a pretty street by the river. It's centuries of Paris arguing about what to read and how the body works, on one short block. Now, walk toward the Seine. The next secret's waiting by the bouquinistes' green stalls.",
+  "known_errors": [
+   "Says Hemingway and Joyce frequented the Shakespeare and Company founded in 1951; they went to Sylvia Beach's original shop (1919-1941).",
+   "Says Shakespeare and Company is just around the corner; it is on Rue de la Bûcherie itself, at no. 37.",
+   "Says the Faculty of Medicine was a few blocks away; its old amphitheatre is on Rue de la Bûcherie itself, at nos. 13-15."
+  ]
+ },
+ {
+  "place": "Broad Sanctuary",
+  "neighborhood": "Westminster",
+  "city": "London",
+  "lat": 51.4993,
+  "lng": -0.1273,
+  "mood": "dark_side",
+  "original": "In 1845, the Westminster Improvement Act authorized the demolition of the notorious \"Devil's Acre,\" a squalid slum notorious for its overcrowded and unsanitary conditions. This area, adjacent to Broad Sanctuary, was notorious for its overcrowded and unsanitary conditions. The Act led to the construction of Victoria Street, slicing through the heart of the slum, and the creation of Broad Sanctuary as a grand thoroughfare. The transformation was spearheaded by architect James Pennethorne, who envisioned a cleaner, more dignified entrance to Westminster. The once-dreaded \"Devil's Acre\" was replaced by the elegant terrace of houses known as The Sanctuary, designed by Sir George Gilbert Scott and completed in 1854. This Gothic-style terrace now stands as a testament to the area's dramatic transformation. Yet, the echoes of its grim past linger, a silent reminder of the darkness that once pervaded this very street.",
+  "corrected": "In 1845, the Westminster Improvement Act took aim at the notorious Devil's Acre, a squalid warren of courts and alleys a few streets from here, centred on Old Pye Street, where overcrowding and disease were simply how people lived. The Act drove Victoria Street straight through the heart of the slum, and Peabody housing blocks later rose where some of the worst courts had stood. Broad Sanctuary itself is far older. Its name comes from the medieval sanctuary in front of Westminster Abbey, open ground where people on the run could claim the Church's protection. The improvements opened the space up; they did not create it. Look to the south side and you'll see the Gothic terrace Sir George Gilbert Scott designed, built between 1852 and 1854 on land belonging to the Abbey's Dean and Chapter. It replaced buildings at the entrance to Dean's Yard, cleared so the Abbey's west front could finally be seen. A cleaner face for Westminster, a few streets from some of the worst misery in London. The echoes of that grim past still linger, a silent reminder of the darkness that once pressed right up against this street.",
+  "known_errors": [
+   "Says Scott's Sanctuary terrace replaced the Devil's Acre; the Devil's Acre was around Old Pye Street and was replaced by Victoria Street and Peabody housing.",
+   "Says the 1845 Act created Broad Sanctuary as a thoroughfare; it already existed, named for the medieval sanctuary."
+  ]
+ },
+ {
+  "place": "Bridge Street",
+  "neighborhood": "Westminster",
+  "city": "London",
+  "lat": 51.5007,
+  "lng": -0.1246,
+  "mood": "dark_side",
+  "original": "Look at the iron railings just ahead, the ones curling sharply around New Palace Yard. They’ve stood unmoved while shadows passed through, but they were meant to keep more than crowds out. In 1868, when Westminster Bridge station opened a little ways off, this whole area transformed into a choke point of power—and secrets. Investigators piecing together reports from just around the corner found patterns in complaints about antisocial behavior—nothing that made headlines, but enough whispers to suggest something darker beneath the polished façade of Parliament’s doorstep. No arrests ever followed; merely curious notes filed away, like ghosts trapped in official paperwork. And the clock tower, Big Ben, looming nearby since 1858, kept its relentless ticking over it all, indifferent. But here’s what nobody ever solved: who was the figure spotted slipping through these very streets on nights the lights flickered—vanishing before anyone could ask why? The door was open. The lights were on. They were gone.",
+  "corrected": "Look at the iron railings just ahead, the ones running around New Palace Yard. They've stood unmoved while shadows passed through, and they were meant to keep more than crowds out. They went up between 1866 and 1868, part of Edward Barry's enclosure of the yard, built after a violent reform demonstration showed just how close an angry crowd could get to Parliament's door. In December 1868, Westminster Bridge station opened right here on Bridge Street, and this patch of pavement became a choke point of power, and secrets. Even now, police records from just around the corner log complaints about antisocial behaviour, nothing that makes headlines, just notes filed away, like ghosts trapped in official paperwork. And the clock tower, finished in 1859, has kept its relentless time over all of it ever since. Its great bell was cast in 1858 and first rang out the following summer. Every protest, every deal, every secret carried past these railings, it heard all of it. Indifferent. Watching.",
+  "known_errors": [
+   "Says Big Ben's clock tower has stood since 1858; the tower and clock were completed in 1859 (only the bell dates from 1858).",
+   "Says the New Palace Yard railings were a response to Westminster Bridge station; they came from Barry's 1866-68 enclosure after a reform demonstration.",
+   "Invents an unexplained figure seen slipping through these streets and vanishing; no source."
+  ]
+ },
+ {
+  "place": "Birdcage Walk",
+  "neighborhood": "St James's Park",
+  "city": "London",
+  "lat": 51.5025,
+  "lng": -0.1348,
+  "mood": "dark_side",
+  "original": "In 1664, a pelican was presented to King Charles II as a gift from the Russian ambassador. This exotic bird became one of the first of its kind to inhabit St. James's Park, adding to the royal menagerie that already included camels, crocodiles, and an elephant. The aviary, established during King James I's reign, was a symbol of royal extravagance and curiosity. For over two centuries, only the royal family and the Hereditary Grand Falconer were permitted to drive along Birdcage Walk, reinforcing its exclusivity. By the mid-19th century, the area gained notoriety as a cruising ground for homosexual trysts, reflecting a stark contrast to its royal origins. Today, as you walk along Birdcage Walk, the echoes of its complex past linger, a testament to the layers of history that have unfolded here.",
+  "corrected": "In 1664, the Russian ambassador presented King Charles II with a pair of pelicans. They were among the first of their kind in St. James's Park, and they started the colony of pelicans that still lives there today. They joined a royal menagerie that, under James I, had already included camels, crocodiles, and an elephant. The royal aviary along this road, the birdcages that gave the walk its name, made the park a showcase of royal extravagance and curiosity. Until 1828, only the royal family and the Hereditary Grand Falconer were allowed to drive along Birdcage Walk, which kept it firmly exclusive. By the mid-19th century, the area had gained notoriety as a cruising ground for homosexual trysts, a stark contrast to its royal origins. Today, as you walk along Birdcage Walk, the echoes of its complex past linger, layers of history unfolding right under the trees.",
+  "known_errors": [
+   "Says a single pelican was given to Charles II in 1664; it was a pair."
+  ]
+ },
+ {
+  "place": "Battery Place",
+  "neighborhood": "Battery Park",
+  "city": "New York",
+  "lat": 40.7033,
+  "lng": -74.017,
+  "mood": "behind_scenes",
+  "original": "It's 1808, and right where you’re standing, a circular sandstone fort called Castle Clinton is just being completed. Back then, this wasn’t a charming tourist spot; it was a key defense point defending New York Harbor. Fast forward to today, that same fort is a National Monument, standing like a stubborn time capsule wrapped in rough stone.\n\nNow, take a look out toward the water. A few decades ago, “Superman Returns” filmed a scene here at The Battery, those waterfront views doubling as the edge of the world for a superhero saving New York. But that’s just Hollywood’s gloss. The truth is, this park has seen everything—from soldiers in the War of 1812 to immigrants passing through Castle Garden, the fortress’s later incarnation.\n\nAnd here’s the kicker: this spot still hums with those echoes, even as tourists snap selfies and ferry boats rumble past. You’re not just walking through a park; you’re threading through layers of history that shaped a city, a country, even a culture. So keep going—there’s more secrets waiting just a block south.",
+  "corrected": "It's 1808, and right where you're standing, work has just begun on a circular sandstone fort that will be called Castle Clinton. Back then, this wasn't a charming tourist spot; it was a key point in the defense of New York Harbor, finished in 1811, just in time for the War of 1812. Fast forward to today, that same fort is a National Monument, standing like a stubborn time capsule wrapped in rough stone.\n\nNow, take a look out toward the water. The fort didn't stay a fort. It became Castle Garden, an entertainment hall, and then, from 1855, America's first official immigration station. Millions of newcomers took their first steps into the country right here, decades before Ellis Island opened in 1892. This park has seen everything, from soldiers in the War of 1812 to immigrants carrying all they owned through Castle Garden's doors.\n\nAnd here's the kicker: this spot still hums with those echoes, even as tourists snap selfies and ferry boats rumble past. You're not just walking through a park; you're threading through layers of history that shaped a city, a country, even a culture. So keep going. More secrets are waiting nearby.",
+  "known_errors": [
+   "Says Castle Clinton was being completed in 1808; construction began in 1808 and finished in 1811."
+  ]
+ },
+ {
+  "place": "Bowling Green",
+  "neighborhood": "Financial District",
+  "city": "New York",
+  "lat": 40.7056,
+  "lng": -74.0134,
+  "mood": "behind_scenes",
+  "original": "It’s 1928, and right across from you, 26 Broadway is just finishing its rise into the Financial District skyline. Back then, it wasn’t just another office building—it was the nerve center for Standard Oil, a titan of industry with a grip so tight it practically shaped modern capitalism. Now, glance a little to your left and you’ll see the Charging Bull, that bronze beast planted here in 1989, symbolizing Wall Street’s aggressive energy. But here’s the thing: this sculpture wasn’t always welcomed with open arms. It started as a guerrilla art piece, a bold statement against Wall Street’s power plays, and only later did it slip into the city’s heart as an icon. Between those two giants, the Bowling Green Offices Building, just a stone’s throw from you at 11 Broadway, has quietly watched it all unfold since 1898, a backstage pass to deals and dramas that never made headlines. So next time you pass the bull or glance up at those towering facades, remember—this spot isn’t just history frozen in stone. It’s the echo of power, rebellion, and secrets still humming beneath the city’s roar. And trust me, the real stories here? They’re far from over.",
+  "corrected": "It's 1928, and right across from you, 26 Broadway is just finishing its rise into the Financial District skyline. Back then, it wasn't just another office building. It was the nerve center for Standard Oil, a titan of industry with a grip so tight it practically shaped modern capitalism. Now look for the Charging Bull nearby. It really did arrive guerrilla-style. Arturo Di Modica made it after the 1987 stock market crash as a symbol of optimism, a push to keep going through hard times, and he called it his Christmas gift to New Yorkers. On December 14, 1989, he dropped it, unannounced, on Broad Street in front of the New York Stock Exchange. Police seized it, and within a week it had a new home right here at Bowling Green, rededicated on December 21. So no, it wasn't welcomed with open arms at first, but it was never a protest either. And facing the park, the Bowling Green Offices Building at 11 Broadway has quietly watched it all unfold since 1898, a backstage pass to deals and dramas that never made headlines. So next time you pass the bull or glance up at those towering facades, remember: this spot isn't just history frozen in stone. It's the echo of power, money, and secrets still humming beneath the city's roar. And trust me, the real stories here? They're far from over.",
+  "known_errors": [
+   "Says the Charging Bull was a statement against Wall Street; Di Modica made it as a symbol of optimism after the 1987 crash."
+  ]
+ },
+ {
+  "place": "Asakusa Shrine",
+  "neighborhood": "Asakusa",
+  "city": "Tokyo",
+  "lat": 35.7154,
+  "lng": 139.7975,
+  "mood": "unfiltered",
+  "original": "Okay, let’s get real about Asakusa Shrine. Built way back in the early 1600s—yeah, you’re standing in front of something that shrugged off centuries, fires, earthquakes, even that monster quake in 1923 that leveled half of Tokyo. This place? Still standing, like it’s mocking every disaster Japan can throw at it. \n\nYou see that pair of massive stone lanterns out front, right where the main path splits the crowd? Local gossip says the whole shrine honors three guys who, legend has it, yanked a golden statue right out of the Sumida River. Only in Tokyo do you go fishing and end up founding a religion by accident. \n\nLook, I know Senso-ji gets the postcards, but honestly, Asakusa Shrine is the one with the real backbone—plain, tough, refuses to get showy. Go ahead, argue with me. I'll wait.",
+  "corrected": "Okay, let's get real about Asakusa Shrine. Built in 1649, on the orders of the shogun Tokugawa Iemitsu. Yeah, you're standing in front of something that shrugged off centuries, fires, earthquakes, even that monster quake in 1923 that leveled half of Tokyo. This place? Still standing, like it's mocking every disaster Japan can throw at it.\n\nHere's who it honors: three men. Two fishermen brothers, Hinokuma Hamanari and Hinokuma Takenari, pulled a small statue of Kannon out of the Sumida River in their net. The third, a local landlord named Haji no Nakatomo, wasn't fishing at all. He converted the brothers and turned his own home into a temple for the statue, the temple that became Senso-ji. Only in Tokyo do two brothers go fishing and end up with the city's most famous temple.\n\nLook, I know Senso-ji gets the postcards, but honestly, Asakusa Shrine is the one with the real backbone. Tough as anything. Go ahead, argue with me. I'll wait.",
+  "known_errors": [
+   "Says the shrine was built in the early 1600s; it was built in 1649.",
+   "Says three men pulled the statue out of the river; two fishermen brothers netted it, and the third man, Haji no Nakatomo, was not fishing."
+  ]
+ },
+ {
+  "place": "Sumida Park",
+  "neighborhood": "Asakusa",
+  "city": "Tokyo",
+  "lat": 35.713,
+  "lng": 139.802,
+  "mood": "unfiltered",
+  "original": "1931. That’s when this riverside oasis sprouted up after the Great Kanto Earthquake leveled whatever polite little garden was here before—so this green ribbon running along the Sumida wasn’t born of careful design, but of disaster and refusal to give in. You can still feel that grit in the way the Tokyo Skytree looms over these old cherry trees like some giant watching its humble ancestors try to compete. And by “these old cherry trees,” I mean about 700 of them—half here on the Asakusa side, half across the water—that Tokugawa Yoshimune supposedly had planted. Imagine a shogun planning for the people’s picnics centuries later. That’s unhinged, if you ask me.\n\nWalk a few steps and you hit the Japanese garden and fishing pond that feel like the quiet, sulky sidekick to “big tree, big tower.” Then over to that vivid red gate near the terrace deck, built during the 2024–2025 renovations, designed to lure foot travelers from Asakusa toward the North Garden—and showing that even when they’re trying to make a park friendlier, they couldn’t resist leaking a little ambition into it.\n\nLook, I’ll be real, this place makes me sigh every time—the way it’s both ancient and constantly trying to keep up, with yuletide meetings and food trucks now elbowing in on Edo-era vibes. But damn if it’s not glorious. Keep going north toward that terrace deck—trust me, you want to see what else they’ve snuck in.\n\n(Approximately 220 words—about 50 seconds of spoken audio.)",
+  "corrected": "1931. That's when this riverside park opened, built as part of Tokyo's rebuilding after the Great Kanto Earthquake of 1923 flattened huge parts of the city. It was the biggest of the three big parks Tokyo made after the quake, so this green ribbon along the Sumida wasn't born of careful leisure. It was born of disaster and a refusal to give in. You can still feel that grit in the way Tokyo Skytree looms over the cherry trees like a giant watching its humble ancestors try to compete.\n\nAnd those cherry trees have a pedigree. Cherries have lined this river since the 1700s, when the shogun Tokugawa Yoshimune, so the story goes, had them planted along the banks so ordinary people had somewhere to picnic. The trees you see now are later plantings, but the idea stuck: hundreds of them on both banks, and every spring the whole city seems to squeeze in underneath. Imagine a shogun planning for the people's picnics centuries later. That's unhinged, if you ask me.\n\nLook, I'll be real, this place makes me sigh every time. It's old and it's constantly trying to keep up, both at once. But damn if it's not glorious. Keep going north along the river. Trust me, there's more.",
+  "known_errors": []
+ },
+ {
+  "place": "City Hall Park",
+  "neighborhood": "Civic Center",
+  "city": "New York",
+  "lat": 40.7128,
+  "lng": -74.006,
+  "mood": "behind_scenes",
+  "original": "It’s 1812, and this spot you’re standing on—right in the middle of City Hall Park—just cradled the grand opening of New York City Hall itself. Imagine the buzz: politicians pacing, deals being whispered under the very windows you can see on that unmistakable sandstone building, with its grand columns standing like silent sentinels to centuries of power plays. But the park surrounding it? That used to be the town commons, the gritty heart where everyday New Yorkers gathered before skyscrapers and smartphones turned this place into a polished stage. \n\nNow glance over to the Tweed Courthouse, just a few steps away—the 1881 beast of a building that once housed the notorious political machine run by Boss Tweed himself. Its stone facade still seems to mutter secrets about corruption, backroom bribes, and courtroom drama that shaped this city’s darkest chapters. And if you listen closely—you won’t hear it yet, but half a block south, the ghosts of Nathan Hale’s memorial stand watch, reminding us this spot has stories of sacrifice and defiance too. \n\nThere’s more to this park than meets the eye. Stick around long enough, and you’ll catch the echoes of history’s greatest performances—not just on stage, but in the very streets where New York decided who it was going to be.",
+  "corrected": "It's 1812, and this spot you're standing on, right in the middle of City Hall Park, has just seen New York City Hall finished. Imagine the buzz: politicians pacing, deals being whispered under the windows of that pale stone building, its columns standing like silent sentinels to two centuries of power plays. But the park around it? That was the town Common, the open ground where everyday New Yorkers gathered long before skyscrapers and smartphones turned it into a polished stage.\n\nNow glance over at the Tweed Courthouse, just behind City Hall. Work on it started in 1861 and dragged on until 1881, and its construction bills became the most famous graft of Boss Tweed's political ring, with contractors paid fortunes for work that was never worth it. Its stone facade still seems to mutter about corruption, backroom bribes, and the reckoning that followed. And here in the park stands a statue of Nathan Hale, the young patriot the British hanged in 1776, a reminder that this ground has stories of sacrifice and defiance too.\n\nThere's more to this park than meets the eye. Stick around long enough and you'll catch the echoes of the place where New York decided who it was going to be.",
+  "known_errors": [
+   "Calls City Hall a sandstone building; its facade is marble, later refaced in limestone.",
+   "Says the Tweed Courthouse housed Boss Tweed's political machine; it was a courthouse whose construction was the Tweed Ring's graft.",
+   "Places Nathan Hale's memorial half a block south; his statue stands in City Hall Park itself."
+  ]
+ }
+]

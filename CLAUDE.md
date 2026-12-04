@@ -25,6 +25,7 @@ pytest tests/ -q                                   # full suite
 pytest tests/test_narrate_block.py -q               # one file
 pytest tests/test_narrate_block.py::test_name -q    # one test
 python -m py_compile app/path/to/file.py            # syntax-check a new/edited file without installing anything
+python scripts/review_tours.py calibrate            # automatic story fact-checkers vs 17 known errors (~$7, ~5 min; see its docstring)
 ```
 
 Tests live only under `tests/` (`pyproject.toml` scopes `testpaths` there on purpose — `scripts/manual_checks/` holds one-off scripts that hit live servers and must never be collected by pytest).

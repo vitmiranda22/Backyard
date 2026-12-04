@@ -269,10 +269,9 @@ async def generate_narration(
 
         return narration
 
-    except Exception as e:
-        logger.error(f"OpenAI generation failed for {street}: {e}")
-        import traceback
-        logger.error(traceback.format_exc())
+    except Exception:
+        # Street as a log arg, not in the text: Sentry then groups every failure into one issue instead of one per street.
+        logger.exception("OpenAI generation failed for %s", street)
         return None
 
 
@@ -391,8 +390,8 @@ async def generate_museum_narration(object_facts: dict, museum_name: str, voice:
 
         return narration
 
-    except Exception as e:
-        logger.error(f"Museum narration generation failed for {object_facts['title']}: {e}")
+    except Exception:
+        logger.exception("Museum narration generation failed for %s", object_facts["title"])
         return None
 
 
